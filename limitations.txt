@@ -1,0 +1,10 @@
+The results show associations only. There is no treatment data, so nothing shows that contacting a customer prevents churn.
+The costs (100, 5, 1) are classroom assumptions, and the 22.8% "saving" is not a real forecast.
+At the 8% limit the queue catches only 24.4% of churners, so about three in four stay outside it.
+The model's ranking is moderate (ROC-AUC about 0.74). Class-weighted scores are not true probabilities.
+The data is fictional and covers one year, so it has no seasonality or competitor effects.
+The plan-name variants and the near-empty channel column are unresolved.
+About 1.7% of churn labels are unknown. Missing and out-of-range values, such as the 10.9% missing satisfaction scores, were filled in from training data.
+The four models differ by under 0.01 PR-AUC, so choosing the MLP is not meaningful. Logistic regression is almost as good and easier to explain.
+Recall varies by group: 28% for month-to-month contracts versus 16% for two-year contracts.
+The usage regression doesn't beat the simple "same as this month" baseline.
