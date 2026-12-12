@@ -2,7 +2,7 @@
 
 **Author:** G.Vignesh babu
 **Project:** NovaLink Mobile (fictional) – find customers who may churn in the next 30 days and build a limited review queue.
-**Status:** Analysis complete. A few data-cleaning issues are still open (see [Known issues](#known-issues)).
+**Status:** Analysis complete. A few data-cleaning issues are still open.
 
 ---
 
