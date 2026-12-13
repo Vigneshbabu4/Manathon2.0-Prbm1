@@ -51,7 +51,7 @@ The raw file is never edited. All cleaning is done on a copy.
         └── missing_values_table.csv
 ```
 
-## 4. How to run
+## 4. How to run .
 
 **Requirements:** Python 3.11, Jupyter Notebook (VS Code works well)
 
